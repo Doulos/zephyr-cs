@@ -29,6 +29,9 @@ alias glcdsim='python /zephyr-training/labs/zdoulos/glcdsim'
 alias setuplab='python $HOME/setuplab'
 alias arm-zephyr-eabi-addr2line='/opt/toolchains/zephyr-sdk-0.16.8/arm-zephyr-eabi/bin/arm-zephyr-eabi-addr2line'
 
+# ZEPHYR_ROOT point to Zephyr's main repo
+export ZEPHYR_ROOT="/zephyr-training/deps/zephyr"
+
 # enable completion for west command
 source $HOME/west-completion.bash
 
